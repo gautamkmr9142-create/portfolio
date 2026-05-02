@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gautam | Web Developer</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Gautam Kumar</h1>
+  <p>Web Developer</p>
+
+  <nav>
+    <a onclick="scrollToSection('about')">About</a>
+    <a onclick="scrollToSection('projects')">Projects</a>
+    <a onclick="scrollToSection('contact')">Contact</a>
+  </nav>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>I am a passionate web developer skilled in HTML, CSS, and JavaScript. I build responsive and user-friendly websites.</p>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="project">
+    <h3>Portfolio Website</h3>
+    <p>Created using HTML, CSS, and JavaScript.</p>
+  </div>
+
+  <div class="project">
+    <h3>Landing Page</h3>
+    <p>A responsive business landing page.</p>
+  </div>
+
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+
+  <form onsubmit="return sendMessage()">
+    <input type="text" placeholder="Your Name" required><br>
+    <input type="email" placeholder="Your Email" required><br>
+    <textarea placeholder="Your Message" required></textarea><br>
+    <button type="submit">Send</button>
+  </form>
+
+</section>
+
+<footer>
+  <p>© 2026 Gautam Kumar</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
